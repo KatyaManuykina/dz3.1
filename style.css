@@ -1,0 +1,18 @@
+ol{
+    background-color: pink;
+    margin: 25px;
+    padding: 25px;
+   
+}
+.fruit{
+ list-style: none;
+ margin: 5px;
+}
+.fru{
+    background-color: red;
+}
+span{
+    background-color:brown;
+    margin: 25px;
+    padding: 25px;
+}
